@@ -1,0 +1,34 @@
+.legenda-custom {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.carousel-indicators .active {
+  background-color: #503485;
+}
+
+.col-md-4{
+    color: #533386;
+}
+
+body {
+  background-color: #e9dddd;
+}
+
+.navbar {
+  background-color: rgb(245, 240, 240);
+}
+
+.navbar .navbar-brand {
+  color: #8242b6; 
+}
+
+.navbar .nav-link {
+  color: #8242b6;
+}
+
+.navbar .nav-link:hover {
+  color: #beabdf;
+}
+
